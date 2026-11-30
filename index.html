@@ -2053,32 +2053,17 @@ function createMap(){
         );
 
     /*
-       تصویر ماهواره‌ای NASA GIBS
-       منبع مستقل از ArcGIS؛ تصویر روزانه VIIRS
+       نقشه ماهواره‌ای گوگل هیبرید (Google Hybrid)
+       تصویر ماهواره‌ای همراه با نام معابر و مرزها
     */
-    const satelliteDate =
-        new Date(
-            Date.now() - 24 * 60 * 60 * 1000
-        )
-        .toISOString()
-        .slice(0, 10);
-
-    state.satelliteMap=
+    state.satelliteMap =
         L.tileLayer(
-
-            `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_SNPP_CorrectedReflectance_TrueColor/default/${satelliteDate}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg`,
-
+            "https://{s}.google.com/vt/lyrs=s,h&x={x}&y={y}&z={z}",
             {
-
-                maxZoom:18,
-                maxNativeZoom:9,
-                minZoom:0,
-                tileSize:256,
-                attribution:
-                    "NASA EOSDIS GIBS / VIIRS SNPP"
-
+                maxZoom: 20,
+                subdomains: ["mt0", "mt1", "mt2", "mt3"],
+                attribution: "Google Maps Hybrid"
             }
-
         );
 
 
