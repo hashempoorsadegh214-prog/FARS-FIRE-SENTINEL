@@ -3,7 +3,7 @@ name: Update Fars Fire Data
 on:
 
   schedule:
-    - cron: "1 * * * *"
+    - cron: "23 */1 * * *"
 
   workflow_dispatch:
 
