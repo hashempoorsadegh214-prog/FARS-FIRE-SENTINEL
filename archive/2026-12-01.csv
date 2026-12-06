@@ -1,5 +1,0 @@
-﻿latitude,longitude,acq_date,acq_time,iran_date,iran_time,year,month,day,satellite,instrument,detected_sensor,confidence,frp,brightness,daynight,scan,track
-28.85282,53.8904,2026-12-01,949,2026-12-01,13:19,2026,12,1,N20,VIIRS,VIIRS,n,7.63,335.67,D,0.45,0.39
-28.86769,52.44302,2026-12-01,949,2026-12-01,13:19,2026,12,1,N20,VIIRS,VIIRS,n,2.74,334.49,D,0.41,0.37
-28.96012,54.00184,2026-12-01,949,2026-12-01,13:19,2026,12,1,N20,VIIRS,VIIRS,n,6.8,333.3,D,0.46,0.39
-28.38404,53.31209,2026-12-01,854,2026-12-01,12:24,2026,12,1,N21,VIIRS,VIIRS,n,2.63,325.24,D,0.35,0.56
